@@ -5,14 +5,14 @@ const Services = () => {
   const serviceCards = [
     {
       title: "Skin Treatments",
-      imgUrl: "https://images.unsplash.com/photo-1512496015851-a1fbaf3b79ce?auto=format&fit=crop&w=1200&q=80",
+      imgUrl: "/laser.jpg",
       desc: "Advanced protocols for clearing acne, reducing pigmentation, and restoring your skin's natural luminance.",
       list: ["Acne & Scarring", "Hyperpigmentation", "Skin Brightening"],
       widthClass: "w-full md:w-[60%]"
     },
     {
       title: "Laser Treatments",
-      imgUrl: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80",
+      imgUrl: "/laaser.jpeg",
       desc: "Visakhapatnam's most advanced laser technologies for resurfacing and permanent reduction.",
       list: ["Laser Hair Reduction", "Laser Resurfacing", "Tattoo Removal"],
       widthClass: "w-full md:w-[38%]"
@@ -26,7 +26,7 @@ const Services = () => {
     },
     {
       title: "Hair Transplant",
-      imgUrl: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=800&q=80",
+      imgUrl: "hair.jpg",
       desc: "Surgical precision for permanent, natural-looking hair restoration performed by Dr. Sandeep.",
       list: ["FUE Technique", "Eyebrow Transplant", "Beard Restoration"],
       widthClass: "w-full md:w-[32%]"

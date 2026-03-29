@@ -155,7 +155,7 @@ const Home = () => {
         <div className="flex flex-col space-y-[2%] md:space-y-0">
           <div className="flex flex-col md:flex-row justify-between mb-0 md:mb-[2%] space-y-4 md:space-y-0">
             <ServiceCard title="Skin Treatments" imgUrl="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=80" index={1} widthClass="w-full md:w-[60%]" heightClass="h-[480px]" />
-            <ServiceCard title="Laser Treatments" imgUrl="/laser.jpg" index={2} widthClass="w-full md:w-[38%]" heightClass="h-[480px]" />
+            <ServiceCard title="Laser Treatments" imgUrl="/hydrafacial.jpeg" index={2} widthClass="w-full md:w-[38%]" heightClass="h-[480px]" />
           </div>
           <div className="flex flex-col md:flex-row justify-between space-y-4 md:space-y-0">
             <ServiceCard title="Hair Treatments" imgUrl="https://images.unsplash.com/photo-1620331311520-246422fd82f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" index={3} widthClass="w-full md:w-[32%]" heightClass="h-[320px]" />
